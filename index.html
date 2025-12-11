@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Manager</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="header">
+    <h1 class="header__title">Movie Manager</h1>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2 class="section__title">Add New Movie</h2>
+
+      <form id="add-movie-form" class="form">
+        <input type="text" id="title" placeholder="Movie Title" required />
+        <input type="number" id="year" placeholder="Year" required />
+        <input type="text" id="genre" placeholder="Genre" required />
+        <button type="submit" class="btn btn--primary">Add Movie</button>
+      </form>
+    </section>
+
+    <section class="section section--search">
+      <h2 class="section__title">Search Movies</h2>
+      <input type="text" id="search-input" placeholder="Search by title..." class="input" />
+    </section>
+
+    <section class="section">
+      <h2 class="section__title">Movie List</h2>
+      <div id="movie-list" class="movie-grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

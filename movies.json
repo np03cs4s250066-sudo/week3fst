@@ -1,0 +1,22 @@
+{
+  "movies": [
+    {
+      "id": "3",
+      "title": "Dune",
+      "genre": "Sci-Fi",
+      "year": 2021
+    },
+    {
+      "id": "4",
+      "title": "sanam",
+      "genre": "romantic",
+      "year": 2025
+    },
+    {
+      "id": "fccf",
+      "title": "Animal",
+      "genre": "action",
+      "year": 2023
+    }
+  ]
+}
